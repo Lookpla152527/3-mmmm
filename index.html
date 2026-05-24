@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>ครบรอบ 3 เดือน</title>
+<meta property="og:title" content="ครบรอบ 3 เดือน">
+<meta property="og:description" content="มีของขวัญมาให้ลองกดเปิดดูนะ ❤️">
+<meta name="description" content="ครบรอบ 3 เดือน">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 3 Months Anniversary</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;500&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #ffeef2;
+    font-family: 'Kanit', sans-serif;
+    overflow: hidden;
+    text-align: center;
+}
+
+/* พื้นหลังหัวใจ */
+.heart-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* ทุกหน้า */
+#gift-page,
+#pass-page,
+#message-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ซ่อนหน้าต่างๆ */
+#pass-page,
+#message-page {
+    display: none;
+}
+
+/* กล่องของขวัญ */
+.gift-box {
+    width: 200px;
+    height: 200px;
+    background-color: #ff8fa3;
+
+    position: relative;
+
+    cursor: pointer;
+
+    border-radius: 15px;
+
+    box-shadow: 0 10px 25px rgba(255, 77, 109, 0.3);
+
+    transition: transform 0.3s;
+
+    margin-bottom: 30px;
+}
+
+.gift-box:hover {
+    transform: scale(1.05);
+}
+
+/* ริบบิ้นแนวตั้ง */
+.gift-box::before {
+    content: '';
+
+    position: absolute;
+
+    width: 40px;
+    height: 100%;
+
+    background-color: #ff4d6d;
+
+    left: 50%;
+    top: 0;
+
+    transform: translateX(-50%);
+}
+
+/* ริบบิ้นแนวนอน */
+.gift-box::after {
+    content: '';
+
+    position: absolute;
+
+    width: 100%;
+    height: 40px;
+
+    background-color: #ff4d6d;
+
+    left: 0;
+    top: 50%;
+
+    transform: translateY(-50%);
+}
+
+/* ปุ่ม */
+.btn-open {
+    padding: 12px 35px;
+    background-color: #ff4d6d;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-family: 'Kanit', sans-serif;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 77, 109, 0.4);
+    transition: background 0.3s;
+}
+
+.btn-open:hover {
+    background-color: #ff1a43;
+}
+
+/* ช่องกรอกรหัส */
+input[type="password"] {
+    padding: 12px;
+    font-size: 1.1rem;
+    border: 2px solid #ff8fa3;
+    border-radius: 10px;
+    outline: none;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* การ์ดข้อความ */
+.message-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(255, 143, 163, 0.3);
+    border: 2px solid #ff8fa3;
+    max-width: 320px;
+}
+
+h1 {
+    color: #ff4d6d;
+}
+
+p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.heart-icon {
+    color: #ff4d6d;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="heart-bg" id="heart-bg"></div>
+
+<!-- หน้า 1 -->
+<div id="gift-page">
+
+    <h1>Happy 3 Months 💖</h1>
+
+    <div class="gift-box" onclick="goToPass()"></div>
+
+    <button class="btn-open" onclick="goToPass()">
+        กดเปิดกล่องของขวัญ 🎁
+    </button>
+
+</div>
+
+<!-- หน้า 2 -->
+<div id="pass-page">
+
+    <h2>ใส่รหัสผ่านเพื่อเปิดอ่าน ❤️</h2>
+
+    <input
+        type="password"
+        id="passwordInput"
+        placeholder="ใส่รหัสที่นี่..."
+    >
+
+    <button class="btn-open" onclick="checkPassword()">
+        ตกลง
+    </button>
+
+</div>
+
+<!-- หน้า 3 -->
+<div id="message-page">
+
+    <div class="message-card">
+
+        <div class="heart-icon">❤️</div>
+
+        <h1>Happy 3rd Month!</h1>
+
+        <p>
+            สุขสันต์วันคบรอบ 3 เดือนนะพี่💖 <br>
+            มีความสุขมากๆ ยิ้มเยอะๆ น้าาา <br>
+            ดูแลตัวเองด้วยช่วงนี้หน้าฝน เดี๋ยวจะไม่สบาย <br>
+            น้องก็ขอโทษถ้าบางทีทำอะไรที่พี่ไม่ชอบ <br>
+            อย่าเพิ่งรีบไปไหนนะ อยู่กับน้องไปนานๆ 💖
+        </p>
+
+        <p style="font-weight:bold;">
+            รักพี่ที่สุดเลยยยย 💖
+        </p>
+
+    </div>
+
+</div>
+
+<script>
+
+/* หัวใจลอย */
+function createHeart() {
+
+    const heart = document.createElement('div');
+
+    heart.innerHTML = '❤️';
+
+    heart.style.position = 'absolute';
+
+    heart.style.left = Math.random() * 100 + 'vw';
+
+    heart.style.top = '100vh';
+
+    heart.style.fontSize =
+        (Math.random() * 20 + 10) + 'px';
+
+    heart.style.opacity = Math.random();
+
+    heart.style.transition =
+        'transform 5s linear, opacity 5s';
+
+    document
+        .getElementById('heart-bg')
+        .appendChild(heart);
+
+    setTimeout(() => {
+
+        heart.style.transform =
+            `translateY(-110vh)
+            rotate(${Math.random() * 360}deg)`;
+
+        heart.style.opacity = '0';
+
+    }, 100);
+
+    setTimeout(() => {
+
+        heart.remove();
+
+    }, 6000);
+}
+
+setInterval(createHeart, 300);
+
+/* ไปหน้ากรอกรหัส */
+function goToPass() {
+
+    document.getElementById('gift-page')
+        .style.display = 'none';
+
+    document.getElementById('pass-page')
+        .style.display = 'flex';
+}
+
+/* เช็ครหัส */
+function checkPassword() {
+
+    const pass =
+        document.getElementById('passwordInput').value;
+
+    if (pass === '250269') {
+
+        document.getElementById('pass-page')
+            .style.display = 'none';
+
+        document.getElementById('message-page')
+            .style.display = 'flex';
+
+    } else {
+
+        alert('รหัสผ่านไม่ถูกต้อง ❤️');
+    }
+}
+
+</script>
+
+</body>
+</html>
